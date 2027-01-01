@@ -89,3 +89,7 @@ Le modèle présente certaines limites :
 - Les prédictions sont basées sur les données disponibles et ne garantissent pas le comportement futur des clients.
 
 Malgré ces limites, le modèle permet d'identifier une grande partie des clients susceptibles de résilier leur abonnement.
+
+## Application en ligne
+
+[Tester l'application Customer Churn Prediction] (https://customer-churn-prediction-yayaya90200.streamlit.app)
