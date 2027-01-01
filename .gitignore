@@ -1,0 +1,3 @@
+.venv/
+notebooks/catboost_info/
+.DS_Store
